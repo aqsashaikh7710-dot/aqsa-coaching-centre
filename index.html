@@ -1,0 +1,770 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>My Portfolio</title>
+    <style>
+      body{
+        background-color:pink;
+        font-family: Arial, sans-serif;
+      }
+      .card{
+        background: white;
+        width: 350px;
+        margin: 50px auto;
+        padding: 20px;
+        border-radius:15px;
+        box-shadow:0 0 10px gray;
+      }
+      h1{
+        color: darkblue;
+      }
+      h2 {
+        color: blue;
+      }
+      p{
+        color: green;
+      }
+      button{
+        background-color:pink;
+        color: white;
+        border: none;
+        padding: 12px 25px;
+        border-radius: 10px;
+        font-size: 18px;
+        cursor: pointer;
+      }
+      button:hover{
+        background-color: yellow;
+      }
+      h1 {
+        text-align: center;
+      }
+nav {
+    background: darkblue;
+    padding: 15px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: yellow;
+}
+.hero {
+    background: white;
+    max-width: 800px;
+    margin: 40px auto;
+    padding: 50px 20px;
+    border-radius: 20px;
+    box-shadow: 0 0 15px gray;
+    text-align: center;
+}
+
+.hero h1 {
+    color: darkblue;
+    font-size: 42px;
+}
+
+.hero p {
+    color: green;
+    font-size: 20px;
+}
+
+.hero button {
+    background: darkblue;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 8px;
+    font-size: 18px;
+    cursor: pointer;
+}
+
+.hero button:hover {
+    background: blue;
+}
+      .courses{
+        text-align:center;
+        padding: 30px;
+      }
+
+      .course{
+        background:white;
+        margin: 20px auto;
+        padding: 20px;
+        max-width: 300px;
+        border-radius: 15px;
+        box-shadow:0 5px 15px gray;
+      }
+
+      .course h3{
+        color:darkblue;
+        font-size: 24px;
+      }
+      .course h3{
+        color:darkblue;
+        font-size:24px;
+      }
+      .course p{
+        color:green;
+      }
+     .courses {
+    text-align: center;
+    padding: 30px;
+}
+
+.course-card {
+    background: white;
+    width: 250px;
+    margin: 20px auto;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 0 10px gray;
+}
+
+.course-card h2 {
+    color: darkblue;
+}
+
+.course-card p {
+    color: green;
+}
+
+.course-card:hover {
+    transform: scale(1.05);
+} 
+  .contact {
+    background: white;
+    width: 300px;
+    margin: 30px auto;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 0 10px gray;
+}
+
+.contact h1 {
+    color: darkblue;
+    text-align: center;
+}
+
+.contact input,
+.contact textarea {
+    width: 100%;
+    padding: 10px;
+    margin: 8px 0;
+    box-sizing: border-box;
+}
+
+.contact button {
+    background: darkblue;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 8px;
+}   
+      @media (max-width: 600px) {
+
+    nav {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+      }
+
+.hero {
+    margin: 30px auto;
+    padding: 60px 25px;
+    text-align: center;
+    background: white;
+    border-radius: 25px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.18);
+}
+
+.hero h1 {
+    font-size: 42px;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 22px;
+    margin-bottom: 30px;
+}
+
+    .course-card {
+        width: auto;
+        margin: 15px 10px;
+    }
+
+    .contact {
+        margin: 30px 10px;
+        padding: 20px;
+    }
+
+      .logo {
+    width: 180px;
+    height: auto;
+    display: block;
+    margin: 20px auto;
+  }
+      @media (max-width: 600px) {
+    nav {
+        flex-direction: row;
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    nav a {
+        font-size: 16px;
+    }
+body > img {
+    width: 250px;
+    height: auto;
+    display: block;
+    margin: 15px auto;
+}
+      .whatsapp-btn {
+  display: inline-block;
+  background-color: #25D366;
+  color: white;
+  padding: 12px 25px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-size: 18px;
+  font-weight: bold;
+  margin-top: 10px;
+}
+      footer {
+  background-color: darkblue;
+  color: white;
+  text-align: center;
+  padding: 30px 15px;
+  margin-top: 30px;
+}
+
+footer h2 {
+  margin-bottom: 10px;
+}
+
+footer p {
+  margin: 8px;
+  color: white;
+}
+
+footer h2 {
+  margin-bottom: 10px;
+  color: white;
+}
+      .about {
+  background: white;
+  padding: 30px 20px;
+  margin: 30px auto;
+  border-radius: 20px;
+  max-width: 600px;
+  box-shadow: 0 5px 15px gray;
+  text-align: center;
+}
+
+.about h1 {
+  color: darkblue;
+}
+
+.about h2 {
+  color: blue;
+}
+
+.about p {
+  color: green;
+  font-size: 18px;
+}
+
+.about a {
+  color: darkblue;
+  font-weight: bold;
+        }
+      .course-card {
+  background: white;
+  padding: 25px 20px;
+  margin: 20px auto;
+  max-width: 500px;
+  border-radius: 20px;
+  box-shadow: 0 5px 15px gray;
+  text-align: center;
+}
+
+.course-card h2 {
+  color: darkblue;
+  font-size: 28px;
+}
+
+.course-card p {
+  color: green;
+  font-size: 18px;
+  margin-bottom: 15px;
+}
+
+.course-btn {
+  background-color: #25D366;
+  color: white;
+  padding: 12px 22px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: bold;
+  display: inline-block;
+}
+      body {
+    background: #f4f7ff;
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+      nav {
+    background: darkblue;
+    padding: 15px;
+    text-align: center;
+    border-radius: 0 0 15px 15px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    margin: 0 10px;
+}
+
+nav a:hover {
+    color: #ffd700;
+}
+      button,
+.course-btn,
+.whatsapp-btn {
+    transition: 0.3s;
+}
+
+button:hover,
+.course-btn:hover,
+.whatsapp-btn:hover {
+    transform: translateY(-2px);
+    opacity: 0.9;
+}
+      .course-options {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-top: 15px;
+}
+
+
+      .course-options button {
+    background-color: darkblue;
+    color: white;
+    border: none;
+    padding: 14px;
+    border-radius: 10px;
+    cursor: pointer;
+    font-weight: bold;
+    font-size: 18px;
+    transition: 0.3s;
+}
+
+.course-options button:hover {
+    background-color: #ffd700;
+    color: darkblue;
+    transform: translateY(-2px);
+}
+  }
+      /* ===== PROFESSIONAL DESIGN ===== */
+
+body {
+    background: linear-gradient(135deg, #eef5ff, #ffffff);
+    color: #222;
+}
+
+nav {
+    background: #0b2d5c;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+
+nav a {
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #ffd700;
+    transform: translateY(-2px);
+}
+
+.hero {
+    background: linear-gradient(135deg, #ffffff, #eaf3ff);
+    border: 1px solid #dbe7f5;
+}
+
+.hero h1 {
+    color: #0b2d5c;
+}
+
+.hero p {
+    color: #26734d;
+}
+
+.hero button,
+.course-options button,
+.contact button {
+    background: #0b2d5c;
+    transition: 0.3s;
+}
+
+.hero button:hover,
+.course-options button:hover,
+.contact button:hover {
+    background: #ffd700;
+    color: #0b2d5c;
+    transform: translateY(-2px);
+}
+
+.course-card {
+    border: 1px solid #e0e8f2;
+    transition: 0.3s;
+}
+
+.course-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
+
+.course-card h2 {
+    color: #0b2d5c;
+}
+
+.course-card p {
+    color: #26734d;
+}
+
+.contact {
+    border: 1px solid #e0e8f2;
+}
+
+.contact input,
+.contact textarea,
+.contact select {
+    border: 1px solid #ccd6e2;
+    border-radius: 8px;
+    outline: none;
+}
+
+.contact input:focus,
+.contact textarea:focus,
+.contact select:focus {
+    border-color: #0b2d5c;
+    box-shadow: 0 0 5px rgba(11,45,92,0.2);
+}
+
+footer {
+    background: #0b2d5c;
+    color: white;
+}
+      @media (max-width: 600px) {
+
+    body {
+        margin: 0;
+        padding: 10px;
+        box-sizing: border-box;
+    }
+
+    .hero {
+        width: 100%;
+        max-width: 100%;
+        margin: 20px auto;
+        padding: 40px 15px;
+        box-sizing: border-box;
+    }
+
+    .hero h1 {
+        font-size: 30px;
+    }
+
+    .hero p {
+        font-size: 18px;
+    }
+
+    .course-card {
+        width: 100%;
+        max-width: 100%;
+        margin: 15px auto;
+        box-sizing: border-box;
+    }
+
+    .about {
+        width: 100%;
+        max-width: 600px;
+        margin: 30px auto;
+        box-sizing: border-box;
+    }
+
+    .contact {
+        width: 100%;
+        max-width: 500px;
+        margin: 30px auto;
+        padding: 20px;
+        box-sizing: border-box;
+    }
+
+    .contact input,
+    .contact textarea,
+    .contact select {
+        width: 100%;
+        box-sizing: border-box;
+    }
+
+    .course-options {
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 5px;
+    }
+}
+      @media (max-width: 600px) {
+
+    body {
+        padding: 0;
+        margin: 0;
+    }
+
+    nav {
+        padding: 12px 10px;
+        gap: 8px;
+        justify-content: center;
+    }
+
+    nav a {
+        font-size: 16px;
+        padding: 5px 8px;
+    }
+
+    .logo {
+        width: 130px;
+        margin: 15px auto;
+    }
+
+    .hero {
+        margin: 20px 15px;
+        padding: 35px 15px;
+    }
+
+    .hero h1 {
+        font-size: 30px;
+        line-height: 1.2;
+    }
+
+    .hero p {
+        font-size: 18px;
+        line-height: 1.4;
+    }
+
+    .course-card {
+        width: auto;
+        margin: 15px;
+        padding: 25px 15px;
+    }
+
+    .course-card h2 {
+        font-size: 26px;
+    }
+
+    .course-card p {
+        font-size: 17px;
+    }
+
+    .course-options {
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .course-options button {
+        width: 100%;
+        padding: 12px;
+        font-size: 17px;
+    }
+
+    .about {
+        margin: 20px 15px;
+        padding: 25px 15px;
+    }
+
+    .about h1 {
+        font-size: 30px;
+    }
+
+    .about h2 {
+        font-size: 24px;
+    }
+
+    .about p {
+        font-size: 17px;
+    }
+
+    .contact {
+        width: auto;
+        margin: 20px 15px;
+        padding: 20px;
+    }
+
+    .contact h1 {
+        font-size: 28px;
+    }
+
+    .contact input,
+    .contact textarea,
+    .contact select {
+        width: 100%;
+        box-sizing: border-box;
+        font-size: 16px;
+    }
+
+    .contact button {
+        width: 100%;
+        font-size: 17px;
+    }
+
+    footer {
+        margin-top: 20px;
+        padding: 25px 15px;
+    }
+      }
+    </style>
+  </head>
+  <body>
+<img class="logo" src="./logo.png" alt="Aqsa Coaching Centre Logo">
+   <nav>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#courses">Courses</a>
+    <a href="#contact">Contact</a>
+</nav>
+<section id="home" class="hero">
+    <h1>Welcome to Aqsa coaching centre</h1>
+    <p>Learn Maths, English and Science with us.</p>
+<button type="button" onclick="window.location.href='https://wa.me/917710967652?text=Hello%20Aqsa%20Coaching%20Centre%2C%20I%20want%20to%20join%20the%20course.'">
+  Join Now
+</button>
+</section>
+  
+  <section id="about" class="about">
+    <h1>Aqsa coaching centre</h1>
+    <h2>Experienced teacher</h2>
+    <p><b>I am a mathematics teacher</b></p>
+    <p>I teach Mathematics and English for Classes 1 to 10.</p>
+    <p><b>Phone:</b> <a href="tel:+917710967652">+917710967652</a></p>
+    <p><b>Email:</b> <a href="mailto:aaqsashaikh7710@gmail.com">aqsashaikh7710@gmail.com</a></p>
+  <a href="https://wa.me/917710967652" class="whatsapp-btn">WhatsApp Me</a>
+  </section>
+   <section id="courses" class="courses">
+    <h1>Our Courses</h1>
+
+  <div class="course-card">
+    <h2>Mathematics</h2>
+    <p>Class 1 to 10</p>
+    <div class="course-options">
+
+    <button onclick="window.location.href='https://wa.me/917710967652?text=Hello%20Aqsa%20Coaching%20Centre!%20I%20want%20to%20enquire%20about%20the%20Offline%20Mathematics%20course.'">
+        🏫 Offline Course
+    </button>
+
+    <button onclick="window.location.href='https://wa.me/917710967652?text=Hello%20Aqsa%20Coaching%20Centre!%20I%20want%20to%20enquire%20about%20the%20Online%20Mathematics%20course.'">
+        💻 Online Course
+    </button>
+
+</div>
+  </div>
+    <div class="course-card">
+    <h2>English</h2>
+    <p>Grammar and Spoken English</p>
+      <div class="course-options">
+      <button onclick="window.open('https://wa.me/917710967652?text=Hello%20Aqsa%20Coaching%20Centre!%20I%20want%20to%20join%20the%20English%20Offline%20Course.')">
+    🏫 Offline Course
+</button>
+
+
+<button onclick="window.open('https://wa.me/917710967652?text=Hello%20Aqsa%20Coaching%20Centre!%20I%20want%20to%20join%20the%20English%20Online%20Course.')">
+    💻 Online Course
+</button>
+      </div>
+    </div>
+
+    <div class="course-card">
+    <h2>Science</h2>
+      <div class="course-options">
+    <button onclick="window.open('https://wa.me/917710967652?text=Hello%20Aqsa%20Coaching%20Centre!%20I%20want%20to%20join%20the%20Science%20Offline%20Course.')">
+    🏫 Offline Course
+</button>
+
+<button onclick="window.open('https://wa.me/917710967652?text=Hello%20Aqsa%20Coaching%20Centre!%20I%20want%20to%20join%20the%20Science%20Online%20Course.')">
+    💻 Online Course
+</button>
+   </div>
+</div>
+  </section>
+    <section id="contact" class="contact">
+    <h1>Contact Me</h1>
+
+    <input type="text" placeholder="Your Name">
+
+    <input type="tel" placeholder="Phone Number">
+
+    <input type="email" placeholder="Email">
+      
+      <select id="course">
+  <option value="">Select Course</option>
+  <option value="Mathematics">Mathematics</option>
+  <option value="English">English</option>
+  <option value="Science">Science</option>
+</select>
+
+<select id="mode">
+  <option value="">Select Mode</option>
+  <option value="Offline">🏫 Offline Course</option>
+  <option value="Online">💻 Online Course</option>
+</select>
+
+    <textarea placeholder="Your Message">
+      
+    </textarea>
+
+    <button type="button" onclick="sendWhatsApp()">Send Message</button>
+    <script>
+function sendWhatsApp() {
+  let name = document.querySelector('input[placeholder="Your Name"]').value;
+let phone = document.querySelector('input[placeholder="Phone Number"]').value;
+let email = document.querySelector('input[placeholder="Email"]').value;
+let message = document.querySelector('textarea[placeholder="Your Message"]').value;
+  let course = document.getElementById("course").value;
+let mode = document.getElementById("mode").value;
+
+    const text = "Hello Aqsa Coaching Centre!\n\n" +
+        "Name: " + name + "\n" +
+        "Phone: " + phone + "\n" +
+        "Email: " + email + "\n" +
+      "Course: " + course + "\n" +
+         "Mode: " + mode + "\n" +
+        "Message: " + message;
+  const url = "https://api.whatsapp.com/send?phone=917710967652&text=" + encodeURIComponent(text);
+
+window.location.href = url;
+}
+</script>
+      <footer>
+  <h2>Aqsa Coaching Centre</h2>
+  <p>Learn • Grow • Succeed</p>
+  <p>Phone: 917710967652</p>
+  <p>Email: aqsashaikh7710@gmail.com</p>
+  <p>© 2026 Aqsa coaching Centre</p>
+</footer>
+  </body>
+</html>
