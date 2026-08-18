@@ -87,19 +87,23 @@
 
     <p>Have any questions? Contact Aqsa Coaching Centre.</p>
 
-    <label>Your Name</label>
-    <input type="text" placeholder="Enter your name">
+    <form action="mailto:YOUR-EMAIL@gmail.com" method="post" enctype="text/plain">
 
-    <label>Phone Number</label>
-    <input type="tel" placeholder="Enter your phone number">
+<label>Your Name</label>
+<input type="text" name="Name" placeholder="Enter your name" required>
 
-    <label>Email</label>
-    <input type="email" placeholder="Enter your email">
+<label>Phone Number</label>
+<input type="tel" name="Phone" placeholder="Enter your phone number" required>
 
-    <label>Message</label>
-    <textarea rows="5" placeholder="Write your message"></textarea>
+<label>Email</label>
+<input type="email" name="Email" placeholder="Enter your email" required>
 
-    <button type="button">Send Message</button>
+<label>Message</label>
+<textarea name="Message" rows="5" placeholder="Write your message" required></textarea>
+
+<button type="submit">Send Message</button>
+
+    </form>
 
 </div>
 
